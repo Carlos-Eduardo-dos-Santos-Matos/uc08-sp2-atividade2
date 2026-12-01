@@ -1,0 +1,14 @@
+D:\Atividade2\Atividade5\bin\Debug\net10.0\Atividade5.exe
+D:\Atividade2\Atividade5\bin\Debug\net10.0\Atividade5.deps.json
+D:\Atividade2\Atividade5\bin\Debug\net10.0\Atividade5.runtimeconfig.json
+D:\Atividade2\Atividade5\bin\Debug\net10.0\Atividade5.dll
+D:\Atividade2\Atividade5\bin\Debug\net10.0\Atividade5.pdb
+D:\Atividade2\Atividade5\obj\Debug\net10.0\Atividade5.GeneratedMSBuildEditorConfig.editorconfig
+D:\Atividade2\Atividade5\obj\Debug\net10.0\Atividade5.AssemblyInfoInputs.cache
+D:\Atividade2\Atividade5\obj\Debug\net10.0\Atividade5.AssemblyInfo.cs
+D:\Atividade2\Atividade5\obj\Debug\net10.0\Atividade5.csproj.CoreCompileInputs.cache
+D:\Atividade2\Atividade5\obj\Debug\net10.0\Atividade5.dll
+D:\Atividade2\Atividade5\obj\Debug\net10.0\refint\Atividade5.dll
+D:\Atividade2\Atividade5\obj\Debug\net10.0\Atividade5.pdb
+D:\Atividade2\Atividade5\obj\Debug\net10.0\Atividade5.genruntimeconfig.cache
+D:\Atividade2\Atividade5\obj\Debug\net10.0\ref\Atividade5.dll
